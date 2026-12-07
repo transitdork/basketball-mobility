@@ -101,7 +101,6 @@ function initialise({exercises, sessions}) {
     return true;
   };
   const safetyText=`<p>Move slowly and stay within a comfortable range. A gentle pulling sensation is fine. Stop if you feel pain or an injury feels worse. Breathe normally and avoid bouncing. If pain continues or you’re returning from an injury, seek advice from a health professional before continuing.</p><a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848" target="_blank" rel="noopener noreferrer">Mayo Clinic Stretching Safety</a>`;
-  const safety=`<aside class="safety-note" aria-label="Stretching safety"><strong>Stretching safety</strong>${safetyText}</aside>`;
   const safetyDisclosure=`<details class="safety-note"><summary>Stretching safety</summary>${safetyText}</details>`;
   function completion(value) {
     return {checked:value===true||value?.checked===true,runs:Number.isSafeInteger(value?.runs)&&value.runs>0?value.runs:0};
@@ -165,10 +164,10 @@ function initialise({exercises, sessions}) {
     const {checked,runs}=completion(progress()[s.id]);
     if (state?.id !== s.id) state=null;
     if (state?.done) return `<a class="back" href="#sessions">All sessions</a><section class="panel"><h1>Session complete</h1><p>${esc(s.name)}</p>${state.runs?`<p class="run-count">${runLabel(state.runs)}</p>`: ''}<div class="actions">${btn('Redo session','start')}<a class="primary" href="#sessions">Back to sessions</a></div></section>`;
-    if (!state) return `<a class="back" href="#sessions">All sessions</a><p class="meta">Session ${s.id}</p><h1>${esc(s.name)}</h1>${safety}
+    if (!state) return `<a class="back" href="#sessions">All sessions</a><p class="meta">Session ${s.id}</p><h1>${esc(s.name)}</h1>${safetyDisclosure}
       <dl class="session-stats"><div><dt>Total time</dt><dd>${duration(s.seconds)}</dd><small>Includes transitions</small></div><div><dt>Exercises</dt><dd>${s.ids.length}</dd></div></dl>
       <p>${esc(s.description)}</p><p><strong>Focus</strong> ${esc(s.focus)}</p>
-      <div class="actions">${btn(checked||runs?'Redo session':'Start session','start','primary')}${btn('Save session for offline','offline')}${audioButton()}</div>
+      <div class="actions session-actions">${btn(checked||runs?'Redo session':'Start session','start','primary')}${btn('Save offline','offline')}${audioButton()}</div>
       <label class="completion"><input type="checkbox" data-complete="${s.id}" ${checked?'checked':''}> Mark session complete</label>
       ${runs?`<p class="run-count">${runLabel(runs)}</p>`:''}<p class="status" role="status"></p>
       <h2>Exercise order</h2>${s.ids.map((id,i)=>{
@@ -181,7 +180,7 @@ function initialise({exercises, sessions}) {
     const e=byId.get(s.ids[index]);
     if(phase.ready) return `<div class="sectionHead"><div><p class="meta">Session ${s.id}</p><h2>${esc(s.name)}</h2></div>${btn('Close session','close')}</div>
       <section class="ready-countdown" aria-label="Session starting countdown"><h1>Ready</h1><div class="clock" aria-label="Seconds until first exercise">${state.remaining}</div><p>First exercise · ${esc(e.name)}</p></section>
-      <div class="actions">${btn(state.end?'Pause timer':'Resume timer','pause')}${audioButton()}${btn('Start exercise now','next')}</div>${safetyDisclosure}<p class="status" role="status"></p>`;
+      <div class="actions session-actions ready-actions">${btn(state.end?'Pause':'Resume','pause')}${audioButton()}${btn('Start now','next')}</div>${safetyDisclosure}<p class="status" role="status"></p>`;
     const previous=index>0;
     return `<div class="sectionHead"><div><p class="meta">Session ${s.id} · Exercise ${index+1} of ${s.ids.length}</p><h2>${esc(s.name)}</h2></div>${btn('Close session','close')}</div>
       <section class="timer-bar"><div><strong>${esc(phase.label)}</strong><div class="clock" aria-label="Current interval time remaining">${phase.countdown?state.remaining:fmt(state.remaining)}</div></div><div><span class="meta">Session time left</span><div class="session-clock">${fmt(sessionRemaining(state))}</div></div><div class="actions timer-actions">${btn(state.end?'Pause':'Resume','pause')}${audioButton()}${btn('Restart','start')}${!phase.transition&&audio&&'speechSynthesis' in window?btn('Hear cue','cue'):''}</div></section>
