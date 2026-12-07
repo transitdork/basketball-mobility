@@ -1,17 +1,18 @@
-const SHELL = 'boomers-mobility-shell-v18';
+const SHELL = 'boomers-mobility-shell-v19';
 const MEDIA = 'boomers-mobility-media-v4';
 const root = new URL(self.registration.scope);
-const shell = ['./','./index.html','./styles.css','./app.js','./timing.mjs','./library.json','./hero-full-body.jpg','./mobility-icon-80.png','./mobility-icon-180.png','./mobility-icon-192.png','./mobility-icon-512.png','./manifest.webmanifest'];
+const shell = ['./','./index.html','./styles.css?v=18','./app.js?v=18','./timing.mjs','./library.json','./hero-full-body.jpg','./mobility-icon-80.png','./mobility-icon-180.png','./mobility-icon-192.png','./mobility-icon-512.png','./manifest.webmanifest'];
 const relative = url => url.origin === root.origin && url.pathname.startsWith(root.pathname) ? url.pathname.slice(root.pathname.length) : '';
 const allowedMedia = path => /^(production\/M\d{3}(?:-side-hold|-top-hold|-panel3|-frames-9-to-3|-planted-pivot|-five-frames)?\.gif|holds\/M\d{3}(?:-side-hold|-other-side|-panel3|-frame-6)?\.png|storyboards\/M\d{3}\.(png|jpg|webp))$/.test(path);
-self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(shell)).then(()=>self.skipWaiting())));
+self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(shell.map(path=>new Request(new URL(path,root),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(Promise.all([
   caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('boomers-mobility-')&&![SHELL,MEDIA].includes(key)).map(key=>caches.delete(key)))),
   self.clients.claim()
 ])));
 self.addEventListener('fetch',event=>{
   if(event.request.method!=='GET')return;
-  const path=relative(new URL(event.request.url));
+  const url=new URL(event.request.url);
+  const path=relative(url);
   if(event.request.mode==='navigate'&&event.request.url.startsWith(root.href)) {
     event.respondWith(caches.open(SHELL).then(async cache=>await cache.match('./index.html') || fetch(event.request)));
   } else if(allowedMedia(path)) {
@@ -23,7 +24,7 @@ self.addEventListener('fetch',event=>{
       if(response.ok && response.headers.get('Content-Type')?.includes('image/')) await cache.put(event.request,response.clone());
       return response;
     })());
-  } else if(path&&shell.includes('./'+path)) {
+  } else if(path&&shell.includes('./'+path+url.search)) {
     event.respondWith(caches.open(SHELL).then(async cache=>await cache.match(event.request)||fetch(event.request)));
   }
 });
