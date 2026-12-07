@@ -42,3 +42,6 @@ body:has(#storyboard-viewer[open]){overflow:hidden}
 .safety-note a{font-size:.87rem;text-underline-offset:2px}
 .brand-icon{display:block;flex:none;width:36px;height:36px;border-radius:8px}
 @media(max-width:690px){.brand{gap:6px}.brand-icon{width:27px;height:27px}}
+
+/* Route changes move focus to the content landmark for assistive technology. */
+#app:focus { outline: none; }
