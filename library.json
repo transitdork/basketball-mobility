@@ -1,0 +1,2386 @@
+{
+  "exercises": [
+    {
+      "id": "M001",
+      "name": "90/90 lean",
+      "instruction": "Sit with knees bent in a 90/90 position; hinge gently over the front thigh.",
+      "cue": "Keep hands down for support; do not force the knees.",
+      "gif": "production/M001.gif",
+      "storyboard": "storyboards/M001.png",
+      "benefit": "Works on seated hip rotation used when turning, pivoting and getting into a low defensive stance.",
+      "steps": [
+        "Set both legs in a comfortable seated 90/90 position and place your hands down for support.",
+        "Lean forward from the hips over the front thigh, keeping the legs where they are.",
+        "Hold without forcing either knee, then come upright before you change sides."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M001.png",
+      "holdAfterMs": 1600
+    },
+    {
+      "id": "M002",
+      "name": "90/90 switches",
+      "instruction": "Sit with bent knees and feet apart; slowly lower both knees to one side then the other.",
+      "cue": "Use hands behind you; stay in a comfortable range.",
+      "gif": "production/M002.gif",
+      "storyboard": "storyboards/M002.png",
+      "benefit": "Practises moving through hip rotation so you can turn and change direction with control.",
+      "steps": [
+        "Sit with your feet wider than your hips and your hands behind you for support.",
+        "Let both knees lower towards one side within a comfortable range.",
+        "Bring both knees back through centre and lower them towards the other side. Move slowly."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M003",
+      "name": "Active hamstring extensions",
+      "instruction": "Lie on your back, support one thigh with your hands and slowly straighten and bend that knee.",
+      "cue": "Keep the thigh still; avoid locking the knee.",
+      "gif": "production/M003.gif",
+      "storyboard": "storyboards/M003.png",
+      "benefit": "Practises straightening the knee with the hip flexed, a range used as you reach into a running stride or slow down.",
+      "steps": [
+        "Lie on your back and support one thigh with both hands.",
+        "Keep that thigh steady as you slowly straighten the knee until you feel light tension.",
+        "Bend the knee again and repeat. Change legs at the prompt."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M004",
+      "name": "Adductor rock-backs",
+      "instruction": "On hands and knees extend one leg sideways with foot supported; gently rock hips backwards and forwards.",
+      "cue": "Keep back neutral and movement small.",
+      "gif": "production/M004.gif",
+      "storyboard": "storyboards/M004.png",
+      "benefit": "Moves the inner thigh through a range used in wide defensive positions, lateral slides and changes of direction.",
+      "steps": [
+        "Start on hands and knees. Extend one leg to the side with the foot supported.",
+        "Slowly rock your hips back towards your heel, then rock forward.",
+        "Keep the range small and the working knee and hands supported throughout."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M005",
+      "name": "Ankle circles",
+      "instruction": "Lift one foot and draw slow circles in both directions.",
+      "cue": "Use a wall for balance.",
+      "gif": "production/M005.gif",
+      "storyboard": "storyboards/M005.png",
+      "benefit": "Practises small movements in every direction at the ankle for foot placement when cutting and landing.",
+      "steps": [
+        "Stand near a wall or sit so you can lift one foot without losing balance.",
+        "Draw small, smooth circles with the lifted foot while keeping the thigh still.",
+        "Reverse direction partway through, then repeat with the other foot."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M006",
+      "name": "Arm circles",
+      "instruction": "Stand tall and circle both arms gradually forwards and backwards.",
+      "cue": "Keep shoulders relaxed.",
+      "gif": "production/M006.gif",
+      "storyboard": "storyboards/M006.png",
+      "benefit": "Develops shoulder mobility and prepares the upper body for shooting, passing and rebounding.",
+      "steps": [
+        "Keep the arms comfortably straight.",
+        "Keep the shoulders relaxed.",
+        "Maintain a stationary torso and lower body.",
+        "Repeat in both forward and backward directions."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete stands upright with both arms extended sideways at shoulder height. She moves both arms through smooth, controlled circular motions, gradually increasing the size of the circles."
+    },
+    {
+      "id": "M007",
+      "name": "Arm swings",
+      "instruction": "Swing arms gently across the chest and open again.",
+      "cue": "Avoid jerking or forcing range.",
+      "gif": "production/M007.gif",
+      "storyboard": "storyboards/M007.png",
+      "benefit": "Develops dynamic shoulder and chest mobility, supporting passing, shooting and defensive arm movements.",
+      "steps": [
+        "Keep the elbows slightly relaxed.",
+        "Maintain a stationary torso and lower body.",
+        "Open the arms to a comfortable range.",
+        "Use smooth, controlled movements."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete stands upright with both arms extended sideways at shoulder height. She gently swings her arms across her chest, opens them outwards and repeats, alternating which arm crosses above the other."
+    },
+    {
+      "id": "M008",
+      "name": "Balance overhead reach",
+      "instruction": "Stand on one leg and reach both hands overhead, then lower.",
+      "cue": "Use wall support; keep standing knee soft.",
+      "gif": "production/M008.gif",
+      "storyboard": null,
+      "benefit": "Develops dynamic balance, overhead mobility, core stability and coordination, supporting rebounding, layups and overhead passing.",
+      "steps": [
+        "Keep the supporting foot firmly planted.",
+        "Maintain a slight bend in the supporting knee.",
+        "Keep the raised knee and hips stationary.",
+        "Extend both arms overhead without excessively arching the lower back.",
+        "Maintain an upright torso and controlled breathing.",
+        "Repeat on both legs."
+      ],
+      "movement": "Balance",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M009",
+      "name": "Balance with head turns",
+      "instruction": "Stand on one leg near a wall and slowly look left and right.",
+      "cue": "Keep eyes level; use support if needed.",
+      "gif": "production/M009.gif",
+      "storyboard": null,
+      "benefit": "Develops dynamic balance and spatial awareness, helping players maintain stability while scanning the court, tracking opponents and identifying passing opportunities.",
+      "steps": [
+        "Keep the supporting knee slightly bent.",
+        "Maintain level hips and an upright torso.",
+        "Turn only the head, approximately 45 degrees in each direction.",
+        "Maintain slow, controlled movements.",
+        "Repeat on the opposite leg."
+      ],
+      "movement": "Balance",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M010",
+      "name": "Bent-knee calf stretch",
+      "instruction": "Face a wall, step one foot back and gently bend both knees with rear heel down.",
+      "cue": "Keep rear foot pointing forward.",
+      "gif": "production/M010.gif",
+      "storyboard": null,
+      "benefit": "Works on the bent-knee ankle range used when you lower into defence, squat for a rebound or land.",
+      "steps": [
+        "Place both hands against a wall and step one foot back.",
+        "With both heels down, gently bend the rear knee until you feel a mild stretch in the lower calf. Hold the position and breathe normally.",
+        "Release slowly and change sides."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M010.png",
+      "holdAfterMs": 2200
+    },
+    {
+      "id": "M011",
+      "name": "Bird dogs",
+      "instruction": "On hands and knees reach opposite arm and leg, return and alternate.",
+      "cue": "Keep hips level and back steady.",
+      "gif": "production/M011.gif",
+      "storyboard": null,
+      "benefit": "Develops core stability, balance, coordination and trunk control, supporting changes of direction and controlled landings.",
+      "steps": [
+        "Keep hands beneath shoulders and knees beneath hips.",
+        "Extend opposite arms and legs together.",
+        "Maintain a neutral spine and level hips.",
+        "Avoid lifting the extended leg above hip height.",
+        "Keep the head aligned with the spine.",
+        "Alternate sides with slow, controlled movements."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete begins on her hands and knees in a tabletop position. She slowly extends one arm forwards and the opposite leg backwards, briefly holds, returns to tabletop and repeats on the opposite side."
+    },
+    {
+      "id": "M012",
+      "name": "Breathing",
+      "instruction": "Sit or lie comfortably and breathe slowly and naturally.",
+      "cue": "Do not hold your breath.",
+      "gif": "production/M012.gif",
+      "storyboard": null,
+      "benefit": "Practises relaxed breathing for winding down after training or regaining your rhythm between bouts of activity.",
+      "steps": [
+        "Sit with your shoulders relaxed or lie with your knees bent and feet resting on the floor.",
+        "Let your ribs and belly expand naturally as you breathe in.",
+        "Breathe out gently and continue at a comfortable rhythm without holding your breath."
+      ],
+      "movement": "Breathing",
+      "pace": "Breathe naturally",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M013",
+      "name": "Butterfly",
+      "instruction": "Sit with soles together and knees relaxed outwards.",
+      "cue": "Sit tall; never push knees down.",
+      "gif": "production/M013.gif",
+      "storyboard": null,
+      "benefit": "Allows a gentle inner-thigh stretch for the wider hip positions used in defence and on lateral steps.",
+      "steps": [
+        "Sit upright and bring the soles of your feet together.",
+        "Allow your knees to relax outward and hold a comfortable position. Keep the pressure off your knees."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "continuous",
+      "holdPose": "holds/M013.png",
+      "holdAfterMs": 2250
+    },
+    {
+      "id": "M014",
+      "name": "Calf raise overhead reach",
+      "instruction": "Rise onto both toes while reaching overhead; lower slowly.",
+      "cue": "Use support if needed; avoid bouncing.",
+      "gif": "production/M014.gif",
+      "storyboard": "storyboards/M014.png",
+      "benefit": "Develops calf strength, ankle stability, overhead mobility and coordination, supporting rebounding and shooting.",
+      "steps": [
+        "Begin standing with feet hip-width apart.",
+        "Slowly raise both heels while extending both arms vertically overhead.",
+        "Keep the balls of both feet grounded.",
+        "Maintain an upright torso without arching the lower back.",
+        "Slowly lower both heels and arms to the starting position.",
+        "Repeat without jumping."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M015",
+      "name": "Calf raise to squat",
+      "instruction": "Rise onto toes, lower heels, then perform a shallow squat.",
+      "cue": "Keep knees tracking over toes.",
+      "gif": "production/M015.gif",
+      "storyboard": "storyboards/M015.png",
+      "benefit": "Develops ankle mobility, calf strength, knee control and coordination, supporting controlled landings and deceleration.",
+      "steps": [
+        "Keep feet shoulder-width apart.",
+        "Raise both heels simultaneously.",
+        "Lower heels fully before commencing the squat.",
+        "Limit knee bend to approximately 30 degrees.",
+        "Keep knees aligned with toes.",
+        "Maintain smooth, controlled movements without jumping."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M016",
+      "name": "Calf raises",
+      "instruction": "Rise onto both toes and lower slowly.",
+      "cue": "Hold a wall; keep ankles aligned.",
+      "gif": "production/M016.gif",
+      "storyboard": "storyboards/M016.png",
+      "benefit": "Builds controlled heel lift and lowering for pushing off, running and absorbing landings.",
+      "steps": [
+        "Stand with your feet roughly hip-width apart and use a wall lightly for balance.",
+        "Rise onto the balls of both feet, keeping weight distributed across the forefeet.",
+        "Lower your heels slowly and repeat without bouncing."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M017",
+      "name": "Calf stretch",
+      "instruction": "Face a wall, step one foot back and keep rear knee straight and heel down.",
+      "cue": "Lean gently without turning foot out.",
+      "gif": "production/M017.gif",
+      "storyboard": null,
+      "benefit": "Works on calf flexibility for ankle movement during running, stopping and preparing to jump.",
+      "steps": [
+        "Place your hands against a wall. Step one foot back and point both feet forward.",
+        "Keep the rear heel down and the back knee straight as you shift gently forward.",
+        "Hold the stretch, then come out slowly and switch sides."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M017.png",
+      "holdAfterMs": 1800
+    },
+    {
+      "id": "M018",
+      "name": "Cat-cow",
+      "instruction": "On hands and knees gently round then release the spine.",
+      "cue": "Move slowly without forcing the neck.",
+      "gif": "production/M018.gif",
+      "storyboard": "storyboards/M018.png",
+      "benefit": "Develops spinal mobility, trunk control and body awareness, supporting athletic posture and recovery.",
+      "steps": [
+        "Keep hands directly beneath shoulders.",
+        "Keep knees directly beneath hips.",
+        "Maintain stationary hands and knees throughout.",
+        "Inhale during the cow position and exhale during the cat position.",
+        "Avoid forcing the spine beyond a comfortable range."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete begins on her hands and knees, gently arches her back while lifting her chest (cow), then slowly rounds her spine while lowering her head (cat). She alternates between these positions in a controlled, continuous movement."
+    },
+    {
+      "id": "M019",
+      "name": "Child’s pose",
+      "instruction": "From hands and knees sit hips gently toward heels and reach forward.",
+      "cue": "Use a cushion or shorten range if knees are uncomfortable.",
+      "gif": "production/M019.gif",
+      "storyboard": "storyboards/M019.png",
+      "benefit": "Promotes back, shoulder and hip mobility, supporting whole-body recovery following training and games.",
+      "steps": [
+        "Keep both hands planted on the floor.",
+        "Gently lower the hips towards the heels.",
+        "Extend both arms forwards.",
+        "Relax the head, neck and shoulders.",
+        "Breathe slowly and avoid forcing the stretch."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "continuous",
+      "holdPose": "holds/M019.png",
+      "holdAfterMs": 1680,
+      "setup": "The athlete begins on her hands and knees, slowly moves her hips backwards towards her heels and extends both arms forwards along the floor. She briefly holds the stretch before returning to the starting tabletop position."
+    },
+    {
+      "id": "M020",
+      "name": "Child’s pose side reach",
+      "instruction": "From a comfortable child’s pose walk hands slightly to one side.",
+      "cue": "Keep breathing; avoid forcing shoulders.",
+      "gif": "production/M020-frames-9-to-3.gif",
+      "storyboard": "storyboards/M020.png",
+      "benefit": "Develops lateral trunk, upper-back and shoulder mobility, supporting overhead reaching, rebounding and post-game recovery.",
+      "steps": [
+        "Settle into child’s pose with both arms reaching forwards.",
+        "Walk both hands towards one side and stop when you feel a gentle stretch along the other side of your torso. Breathe normally as you hold.",
+        "Return through centre before switching sides. Keep your hips over your heels."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M020-frame-6.png",
+      "loopWithHold": true
+    },
+    {
+      "id": "M021",
+      "name": "Chin tucks",
+      "instruction": "Sit tall and gently draw chin straight back, then release.",
+      "cue": "Keep eyes level; do not press hard.",
+      "gif": "production/M021.gif",
+      "storyboard": "storyboards/M021.png",
+      "benefit": "Practises comfortable head alignment, useful after sitting or travelling to games.",
+      "steps": [
+        "Sit tall and look straight ahead.",
+        "Glide your chin a small distance straight back without tipping your head up or down.",
+        "Release gently and repeat in a comfortable range."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M022",
+      "name": "Clamshells",
+      "instruction": "Lie on one side with knees bent and feet together; lift top knee and lower.",
+      "cue": "Pause briefly at the top of the lift, keeping hips stacked and feet together.",
+      "gif": "production/M022.gif",
+      "storyboard": null,
+      "benefit": "Develops glute activation, hip stability and knee control, supporting defensive movements, changes of direction and controlled landings.",
+      "steps": [
+        "Keep hips stacked directly above one another.",
+        "Keep both feet touching throughout.",
+        "Avoid rolling the pelvis backwards.",
+        "Keep the lower leg stationary.",
+        "Perform slow, controlled repetitions before switching sides."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "switch",
+      "setup": "The athlete lies on her side with her hips and knees bent and feet together. She slowly raises her upper knee while keeping her feet touching, briefly holds and lowers the knee to the starting position."
+    },
+    {
+      "id": "M023",
+      "name": "Clock taps",
+      "instruction": "Balance on one leg and lightly tap the other foot forward, sideways and behind.",
+      "cue": "Use support and keep standing knee aligned.",
+      "gif": "production/M023.gif",
+      "storyboard": "storyboards/M023.png",
+      "benefit": "Challenges one-leg control as the free foot reaches in several directions, like reaching or changing direction on court.",
+      "steps": [
+        "Balance on one leg with a soft knee and your weight centred over the foot.",
+        "Lightly touch the other toes in front, to the side and behind, returning through centre each time.",
+        "Keep the standing knee in line with your toes and change legs at the prompt."
+      ],
+      "movement": "Balance",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M024",
+      "name": "Cross-body stretch",
+      "instruction": "Bring one arm across chest and support it with the other arm.",
+      "cue": "Keep shoulder down; avoid pulling at elbow.",
+      "gif": "production/M024.gif",
+      "storyboard": "storyboards/M024.png",
+      "benefit": "Develops mobility through the back of the shoulder, supporting shooting, passing and upper-body recovery.",
+      "steps": [
+        "Bring one arm horizontally across your chest and use the other arm to support it above the elbow.",
+        "Keep both shoulders relaxed and down.",
+        "Support the stretching arm above the elbow.",
+        "Keep the torso facing forwards without rotating.",
+        "Hold a gentle, comfortable stretch.",
+        "Repeat on the opposite side."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M024.png",
+      "holdAfterMs": 1000
+    },
+    {
+      "id": "M025",
+      "name": "Dead bugs",
+      "instruction": "Lie on back with arms up and knees bent; slowly lower opposite arm and leg, then alternate.",
+      "cue": "Keep trunk steady; shorten reach if back arches.",
+      "gif": "production/M025.gif",
+      "storyboard": null,
+      "benefit": "Develops core stability, coordination and pelvic control, supporting balance, defensive positioning and controlled landings.",
+      "steps": [
+        "Keep the lower back gently against the floor.",
+        "Move opposite arms and legs together.",
+        "Keep the non-moving arm and leg stationary.",
+        "Maintain controlled breathing.",
+        "Avoid arching the back.",
+        "Alternate sides slowly."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete lies on her back with both arms pointing towards the ceiling and her hips and knees bent at 90 degrees. She slowly lowers one arm behind her head while extending the opposite leg towards the floor, returns to the starting position and repeats on the other side."
+    },
+    {
+      "id": "M026",
+      "name": "Defensive side steps",
+      "instruction": "Take small sideways steps in a shallow defensive stance, then reverse.",
+      "cue": "Keep feet apart and avoid crossing them.",
+      "gif": "production/M026.gif",
+      "storyboard": null,
+      "benefit": "Develops lateral mobility, defensive footwork, coordination and controlled changes of direction.",
+      "steps": [
+        "Maintain bent knees and lowered hips.",
+        "Lead with the foot closest to the direction of travel.",
+        "Follow with the trailing foot without crossing the legs.",
+        "Maintain a wide, balanced stance.",
+        "Keep the chest lifted and arms extended in a defensive position.",
+        "Maintain a consistent hip height throughout."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete adopts a low defensive stance, takes two controlled lateral steps in one direction and then returns to her starting position."
+    },
+    {
+      "id": "M027",
+      "name": "Defensive weight shifts",
+      "instruction": "In a shallow defensive stance shift weight gently left and right.",
+      "cue": "Keep chest up and knees aligned.",
+      "gif": "production/M027.gif",
+      "storyboard": null,
+      "benefit": "Trains controlled weight transfers while staying low in a defensive stance.",
+      "steps": [
+        "Set your feet wide and bend your hips and knees slightly into a defensive stance.",
+        "Shift weight gently over one foot, then the other, without stepping.",
+        "Keep your chest up and knees tracking in the direction of your toes."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M028",
+      "name": "Doorway stretch",
+      "instruction": "Place forearm against a doorway and gently turn chest away.",
+      "cue": "Keep elbow below or near shoulder height; no pinching.",
+      "gif": "production/M028.gif",
+      "storyboard": "storyboards/M028.png",
+      "benefit": "Develops chest and shoulder flexibility, supporting upper-body posture, shooting and passing.",
+      "steps": [
+        "Place one forearm on a doorway at or just below shoulder height.",
+        "Turn your chest gently away until you feel a comfortable stretch, then hold and breathe normally.",
+        "Return slowly and switch arms."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M028.png",
+      "holdAfterMs": 1400
+    },
+    {
+      "id": "M029",
+      "name": "Figure-four",
+      "instruction": "Lie on back, cross one ankle over opposite thigh and gently draw thigh toward you.",
+      "cue": "Keep head relaxed; do not press knee.",
+      "gif": "production/M029.gif",
+      "storyboard": "storyboards/M029.png",
+      "benefit": "Allows a gentle stretch around the hip and glute after the repeated turns and changes of direction in basketball.",
+      "steps": [
+        "Lie on your back, knees bent and feet on the floor. Cross one ankle over the opposite thigh.",
+        "Reach behind the uncrossed thigh and draw it gently closer until you feel a mild stretch in the hip. Keep your head and shoulders on the floor.",
+        "Hold, lower the supporting foot, uncross your legs and repeat on the other side."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M029.png",
+      "holdAfterMs": 1300
+    },
+    {
+      "id": "M030",
+      "name": "Forward toe taps",
+      "instruction": "Stand on one leg and lightly tap other toes forward, then return.",
+      "cue": "Use wall support; keep knee soft.",
+      "gif": "production/M030.gif",
+      "storyboard": null,
+      "benefit": "Develops dynamic balance, ankle stability, knee control and coordination, supporting deceleration, defensive movements and changes of direction.",
+      "steps": [
+        "Keep the supporting foot firmly planted.",
+        "Maintain a slight bend in the supporting knee.",
+        "Keep hips level and facing forwards.",
+        "Lightly tap the floor without transferring body weight.",
+        "Maintain an upright torso.",
+        "Repeat on both legs."
+      ],
+      "movement": "Balance",
+      "pace": "Keep moving",
+      "pattern": "switch",
+      "setup": "The athlete balances on one leg with a slightly bent supporting knee. She slowly extends her opposite leg forwards, lightly taps her toes against the floor and returns to the balance position."
+    },
+    {
+      "id": "M031",
+      "name": "Glute bridges",
+      "instruction": "Lie on back with knees bent and feet flat; lift hips gently then lower.",
+      "cue": "Avoid arching lower back.",
+      "gif": "production/M031.gif",
+      "storyboard": "storyboards/M031.png",
+      "benefit": "Practises hip extension through the glutes for pushing off, accelerating and rising from a low stance.",
+      "steps": [
+        "Lie on your back with knees bent and both feet flat.",
+        "Press through your feet and lift your hips to a comfortable height, keeping your ribs relaxed.",
+        "Lower your hips slowly. Keep both knees pointing forward as you repeat."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M032",
+      "name": "Hamstring stretch",
+      "instruction": "Lie on back and support one thigh; gently straighten knee until mild stretch.",
+      "cue": "Keep opposite leg comfortable; no pulling hard.",
+      "gif": "production/M032.gif",
+      "storyboard": "storyboards/M032.png",
+      "benefit": "Works on hamstring flexibility for reaching into a stride and hinging while slowing down.",
+      "steps": [
+        "Lie on your back, bend one leg and support the back of that thigh with your hands.",
+        "Gently straighten the knee only as far as a mild hamstring stretch, then hold and breathe.",
+        "Bend the knee, lower the leg and change sides."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M032.png",
+      "holdAfterMs": 2250
+    },
+    {
+      "id": "M033",
+      "name": "Hamstring sweeps",
+      "instruction": "Step one heel forward, bend other knee and hinge slightly while sweeping hands toward shin; alternate.",
+      "cue": "Keep back long; no need to touch toes.",
+      "gif": "production/M033.gif",
+      "storyboard": "storyboards/M033.png",
+      "benefit": "Moves the hamstrings through a controlled reach and return as preparation for running and decelerating.",
+      "steps": [
+        "Step one heel forward with your toes up and bend the back knee slightly.",
+        "Hinge at the hips and sweep both hands down towards the front foot.",
+        "Sweep back up as you stand tall, then repeat with the other leg."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M034",
+      "name": "Heel and toe walking",
+      "instruction": "Walk slowly on heels, then on toes, near a wall.",
+      "cue": "Use small steps; switch halfway.",
+      "gif": "production/M034.gif",
+      "storyboard": "storyboards/M034.png",
+      "benefit": "Practises lifting the toes and heels in turn to improve awareness of foot placement during starts and stops.",
+      "steps": [
+        "Walk slowly on your heels with toes lifted. Use a wall for balance if needed.",
+        "At the prompt change to walking on your toes with your heels lifted.",
+        "Keep steps small and controlled in both parts."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "sequence",
+      "sequence": [
+        "Heel walking",
+        "Toe walking"
+      ]
+    },
+    {
+      "id": "M035",
+      "name": "Heel-to-toe rocks",
+      "instruction": "Stand and gently rock from heels to toes.",
+      "cue": "Hold support; keep movement controlled.",
+      "gif": "production/M035.gif",
+      "storyboard": "storyboards/M035.png",
+      "benefit": "Practises shifting pressure from heel to forefoot for starts, stops and changes in stance.",
+      "steps": [
+        "Stand tall near a stable support with both feet flat.",
+        "Rock gently back onto your heels so the toes lift, then shift forward and let the heels rise.",
+        "Alternate smoothly with small movements and soft knees."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M036",
+      "name": "Hip circles",
+      "instruction": "Stand with hands on hips and draw small circles with pelvis.",
+      "cue": "Keep feet planted; reverse direction.",
+      "gif": "production/M036.gif",
+      "storyboard": null,
+      "benefit": "Moves the hips through several directions before defensive slides, pivots and changes of direction.",
+      "steps": [
+        "Stand with your feet comfortably apart, hands on hips and knees soft.",
+        "Draw a small circle with your pelvis while your feet stay planted.",
+        "Change direction halfway and keep your shoulders relaxed."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M037",
+      "name": "Hip closers",
+      "instruction": "Lift one knee comfortably out to side then bring it toward centre and lower; alternate.",
+      "cue": "Use wall support; keep pelvis steady.",
+      "gif": "production/M037.gif",
+      "storyboard": null,
+      "benefit": "Practises bringing the hip back in towards centre after a wide step or a change of direction.",
+      "steps": [
+        "Stand tall near a support. Lift one knee comfortably out to the side.",
+        "Guide the knee towards the centre before lowering the foot.",
+        "Repeat with the other leg while keeping the torso steady. Follow this inward sequence when using the shared demonstration."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M038",
+      "name": "Hip flexor stretch",
+      "instruction": "Half-kneel on a cushion, tuck pelvis slightly and shift forward gently.",
+      "cue": "Keep trunk upright; avoid arching back.",
+      "gif": "production/M038.gif",
+      "storyboard": null,
+      "benefit": "Works on the front-of-hip range used by the trailing leg when you lengthen your stride or drive to the basket.",
+      "steps": [
+        "Half-kneel on a cushion with the other foot flat in front.",
+        "Tuck the pelvis slightly and shift forward a small distance with your torso upright.",
+        "Hold gently, then reset and change sides."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M038.png",
+      "holdAfterMs": 2600
+    },
+    {
+      "id": "M039",
+      "name": "Hip hinges",
+      "instruction": "Stand with soft knees and push hips back, then return upright.",
+      "cue": "Keep back long and weight balanced.",
+      "gif": "production/M039.gif",
+      "storyboard": null,
+      "benefit": "Practises sending the hips back over planted feet for deceleration, landing and a low defensive stance.",
+      "steps": [
+        "Stand with feet about hip-width apart and bend both knees slightly.",
+        "Send your hips backwards as your torso tips forward with a long back.",
+        "Press through both feet to return upright, then repeat."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M040",
+      "name": "Hip openers",
+      "instruction": "Lift one knee in front, move it gently outward and lower; alternate.",
+      "cue": "Use wall support; do not twist standing knee.",
+      "gif": "production/M040.gif",
+      "storyboard": null,
+      "benefit": "Practises turning the hip outward in the range used to open up for a pivot or change direction.",
+      "steps": [
+        "Stand tall near a support. Lift one knee in front of your body.",
+        "Guide the knee out to the side, then lower the foot.",
+        "Alternate legs while keeping the torso steady. Follow this outward sequence when using the shared demonstration."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M041",
+      "name": "Knee hugs",
+      "instruction": "Lift one knee toward chest and briefly support it, lower and alternate.",
+      "cue": "Briefly hold the knee at the top before lowering it with control.",
+      "gif": "production/M041.gif",
+      "storyboard": null,
+      "benefit": "Practises lifting the knee and balancing over the other foot, as you do in layup preparation.",
+      "steps": [
+        "Stand tall and shift your weight onto one foot.",
+        "Lift the other knee towards your chest and support it briefly with your hands.",
+        "Release, lower the foot with control and switch legs."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M042",
+      "name": "Knee-to-wall",
+      "instruction": "Face a wall with one foot forward; move knee toward wall and return.",
+      "cue": "Keep the heel down. Pause briefly at the closest comfortable point to the wall, then return.",
+      "gif": "production/M042.gif",
+      "storyboard": null,
+      "benefit": "Develops ankle range for squatting, getting low in defence and receiving a landing with control.",
+      "steps": [
+        "Place one foot near a wall and keep the heel on the ground.",
+        "Move the knee towards the wall in line with the toes. Pause briefly at the closest comfortable point, with the heel still down.",
+        "Return slowly and repeat before changing feet."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M043",
+      "name": "Kneeling rotations",
+      "instruction": "Half-kneel and slowly rotate chest left and right with arms crossed.",
+      "cue": "Keep hips facing forward; switch kneeling leg halfway.",
+      "gif": "production/M043.gif",
+      "storyboard": "storyboards/M043.png",
+      "benefit": "Develops thoracic spine and rotational mobility, supporting passing, pivoting and changes of direction.",
+      "steps": [
+        "Keep the front foot and rear knee stationary.",
+        "Maintain an upright torso and stable hips.",
+        "Rotate through the upper back.",
+        "Keep the head, shoulders and arms moving together.",
+        "Use a comfortable rotation of approximately 45 degrees.",
+        "Repeat with the opposite leg forwards."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete begins in a half-kneeling position, with one knee on the floor and the opposite foot planted forwards. With both arms extended in front of her chest, she gently rotates her upper body towards the forward leg before returning to centre."
+    },
+    {
+      "id": "M044",
+      "name": "Lateral leg swings",
+      "instruction": "Hold wall and gently swing one leg sideways and back across centre.",
+      "cue": "Keep torso still and swing small.",
+      "gif": "production/M044.gif",
+      "storyboard": null,
+      "benefit": "Prepares the hips for sideways movement in defensive slides and lateral cuts.",
+      "steps": [
+        "Stand facing a wall or stable support and hold on for balance.",
+        "Swing one leg out to the side and back across your centre in a small range.",
+        "Keep your chest facing forward and change legs at the prompt."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M045",
+      "name": "Lateral lunges",
+      "instruction": "Stand wide, shift hips back over one bent knee, return and alternate.",
+      "cue": "Keep both feet grounded and knee aligned; use shallow range.",
+      "gif": "production/M045.gif",
+      "storyboard": null,
+      "benefit": "Practises loading one side and pushing back to centre for defensive slides and changes in direction.",
+      "steps": [
+        "Set your feet wide with toes facing forward or slightly out.",
+        "Send your hips back over one bent knee while keeping the other leg long and both feet grounded.",
+        "Push through the bent-leg foot to return to centre, then repeat on the other side."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M046",
+      "name": "Lateral toe taps",
+      "instruction": "Balance on one leg and tap other toes sideways, then return.",
+      "cue": "Use wall support and avoid leaning far.",
+      "gif": "production/M046.gif",
+      "storyboard": null,
+      "benefit": "Develops lateral stability, hip control and dynamic balance, supporting defensive slides and changes of direction.",
+      "steps": [
+        "Keep the supporting foot stationary.",
+        "Maintain a slight bend in the supporting knee.",
+        "Keep hips level and facing forwards.",
+        "Avoid leaning sideways or transferring weight onto the tapping foot.",
+        "Perform controlled repetitions before switching legs."
+      ],
+      "movement": "Balance",
+      "pace": "Keep moving",
+      "pattern": "switch",
+      "setup": "The athlete balances on one leg, slowly extends the opposite leg directly out to the side, lightly taps her toes against the floor and returns to the raised balance position."
+    },
+    {
+      "id": "M047",
+      "name": "Lateral weight shifts",
+      "instruction": "Stand wide and slowly transfer weight side to side.",
+      "cue": "Keep both feet down; bend knees gently.",
+      "gif": "production/M047.gif",
+      "storyboard": null,
+      "benefit": "Practises transferring your weight over either foot while staying wide, as in lateral defence.",
+      "steps": [
+        "Stand in a wide base with both feet flat and knees slightly bent.",
+        "Transfer your weight from one leg to the other without lifting your feet.",
+        "Keep the range shallow and your knees tracking with your toes."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M048",
+      "name": "Leg swings",
+      "instruction": "Hold wall and gently swing one leg forward and back.",
+      "cue": "Keep trunk steady; avoid high kicks.",
+      "gif": "production/M048.gif",
+      "storyboard": null,
+      "benefit": "Prepares the front and back of the hip for running strides and drives.",
+      "steps": [
+        "Stand alongside a wall and hold it lightly for balance.",
+        "Swing the free leg forward and back in a small comfortable arc.",
+        "Keep your torso steady and switch legs at the prompt."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M049",
+      "name": "Lunge rotation",
+      "instruction": "Step into a shallow forward lunge and gently rotate chest toward front leg; return and alternate.",
+      "cue": "Keep knee aligned and range comfortable.",
+      "gif": "production/M049.gif",
+      "storyboard": "storyboards/M049.png",
+      "benefit": "Develops hip and thoracic spine mobility, supporting pivoting, passing and changes of direction.",
+      "steps": [
+        "Keep the front foot flat and knee aligned with the toes.",
+        "Maintain stable hips throughout the rotation.",
+        "Rotate through the upper back rather than twisting the knee.",
+        "Keep the torso upright.",
+        "Alternate legs and rotation directions."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete steps forwards into a controlled lunge, raises her arms in front of her chest and gently rotates her upper body towards the forward leg. She then returns to centre before stepping back into the standing position."
+    },
+    {
+      "id": "M050",
+      "name": "March",
+      "instruction": "March gently in place with relaxed arm movement.",
+      "cue": "Keep steps light and controlled.",
+      "gif": "production/M050.gif",
+      "storyboard": "storyboards/M050.png",
+      "benefit": "Gently warms up opposite-arm and leg coordination before basketball footwork.",
+      "steps": [
+        "Stand tall with shoulders and arms relaxed.",
+        "March gently in place, lifting each knee to a comfortable height.",
+        "Let your arms swing naturally and place each foot down lightly."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M051",
+      "name": "Neck rotations",
+      "instruction": "Sit tall and slowly look left and right.",
+      "cue": "Avoid full neck circles or forcing range.",
+      "gif": "production/M051.gif",
+      "storyboard": "storyboards/M051.png",
+      "benefit": "Practises turning your head comfortably to look across the court while your torso stays steady.",
+      "steps": [
+        "Sit tall with shoulders relaxed and gaze level.",
+        "Slowly turn your head left, return to centre and then turn right.",
+        "Keep the torso still and use a small comfortable range."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M052",
+      "name": "Open-book rotations",
+      "instruction": "Lie on side with knees bent and stacked; open top arm across body and return.",
+      "cue": "Keep knees together; follow hand with eyes if comfortable.",
+      "gif": "production/M052.gif",
+      "storyboard": "storyboards/M052.png",
+      "benefit": "Practises upper-back rotation for passing across the body and turning during pivots.",
+      "steps": [
+        "Lie on one side with both knees bent and stacked. Reach both arms in front.",
+        "Open your top arm across your body, letting your upper back turn while your knees stay together. Stay within a comfortable range throughout.",
+        "Return slowly and switch sides at the prompt."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M053",
+      "name": "Overhead side reach",
+      "instruction": "Reach one arm overhead and lean gently to opposite side; alternate.",
+      "cue": "Keep feet grounded and avoid twisting.",
+      "gif": "production/M053.gif",
+      "storyboard": "storyboards/M053.png",
+      "benefit": "Develops lateral trunk and overhead shoulder mobility, supporting rebounding, reaching and multidirectional movement.",
+      "steps": [
+        "Keep both feet firmly grounded.",
+        "Keep hips stable and facing forwards.",
+        "Reach upwards and sideways without twisting the torso.",
+        "Avoid leaning forwards or backwards.",
+        "Alternate between left and right sides."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete stands with her feet shoulder-width apart, raises one arm overhead and gently reaches towards the opposite side. She returns to an upright position before repeating in the other direction."
+    },
+    {
+      "id": "M054",
+      "name": "Pivots",
+      "instruction": "Stand in a comfortable stance and practise small front and reverse pivots; switch pivot foot halfway.",
+      "cue": "Turn through hip and forefoot; do not wrench planted knee.",
+      "gif": "production/M054-five-frames.gif",
+      "storyboard": "storyboards/M054.png",
+      "benefit": "Develops rotational mobility, footwork, spatial awareness and balance when protecting the ball or changing direction.",
+      "steps": [
+        "Begin in a balanced basketball stance with knees slightly bent.",
+        "Establish the left foot as the pivot foot.",
+        "Rotate on the ball of the pivot foot without changing its location.",
+        "Step forwards with the right foot through approximately 90 degrees and return to centre.",
+        "Perform a reverse pivot by stepping backwards through approximately 90 degrees.",
+        "Maintain balance and repeat on the opposite side."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M055",
+      "name": "Quad stretch",
+      "instruction": "Stand near wall, bend one knee and hold ankle gently behind you.",
+      "cue": "Keep knees near each other; use support.",
+      "gif": "production/M055.gif",
+      "storyboard": "storyboards/M055.png",
+      "benefit": "Works on front-of-thigh flexibility for comfortable running and lowering into a lunge after basketball.",
+      "steps": [
+        "Stand tall near a wall and use it for balance if needed.",
+        "Bend one knee, take hold of your ankle behind you and keep the knees close.",
+        "Hold gently without arching your back. Release with control and change sides."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M055.png",
+      "holdAfterMs": 1800
+    },
+    {
+      "id": "M056",
+      "name": "Quadruped hip circles",
+      "instruction": "On hands and knees lift one bent knee slightly and draw small circles.",
+      "cue": "Keep pelvis steady; avoid arching back.",
+      "gif": "production/M056.gif",
+      "storyboard": "storyboards/M056.png",
+      "benefit": "Practises moving the hip while the trunk stays steady, useful for stepping in several directions.",
+      "steps": [
+        "Set your hands under your shoulders and knees under your hips.",
+        "Lift one bent knee slightly and draw small hip circles without rolling the pelvis.",
+        "Reverse direction partway through and switch legs at the prompt."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M057",
+      "name": "Reverse lunge reach",
+      "instruction": "Step back into a shallow lunge and reach overhead; return and alternate.",
+      "cue": "Keep front knee aligned and ribs relaxed.",
+      "gif": "production/M057.gif",
+      "storyboard": "storyboards/M057.png",
+      "benefit": "Develops hip flexor, shoulder and upper-body mobility, supporting driving, rebounding and overhead reaching.",
+      "steps": [
+        "Step one foot back and lower into a shallow reverse lunge.",
+        "Reach both arms overhead while keeping your torso tall and front foot planted.",
+        "Lower your arms and push through the front foot to return. Alternate sides in the guided session."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete steps backwards into a controlled reverse lunge while simultaneously raising both arms overhead. She then returns to standing, lowering her arms to her sides."
+    },
+    {
+      "id": "M058",
+      "name": "Reverse lunges",
+      "instruction": "Step back into a shallow lunge, return and alternate.",
+      "cue": "Use support; keep front foot grounded.",
+      "gif": "production/M058.gif",
+      "storyboard": "storyboards/M058.png",
+      "benefit": "Practises controlling a backward step, then pushing back to a balanced stance.",
+      "steps": [
+        "Stand tall with your hands on your hips.",
+        "Step one foot backwards and lower the rear knee, keeping the front foot planted.",
+        "Rise through the front leg, return to standing and alternate sides."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M059",
+      "name": "Rotational reaches",
+      "instruction": "Stand with soft knees and reach across body while turning chest gently.",
+      "cue": "Allow feet to turn naturally.",
+      "gif": "production/M059.gif",
+      "storyboard": "storyboards/M059.png",
+      "benefit": "Develops rotational mobility, coordination and functional reaching ability, supporting passing, ball protection and changes of direction.",
+      "steps": [
+        "Begin in a balanced athletic stance with slightly bent knees.",
+        "Rotate the torso while extending both arms at chest height.",
+        "Allow the hips and feet to rotate naturally without excessive twisting through the knees.",
+        "Follow the hands with the eyes.",
+        "Return to centre before reaching in the opposite direction.",
+        "Maintain slow, controlled movements."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M060",
+      "name": "Shooting motion",
+      "instruction": "Slowly rehearse a comfortable shooting reach without a ball.",
+      "cue": "Keep both feet grounded and briefly hold the shooting follow-through at the top.",
+      "gif": "production/M060.gif",
+      "storyboard": "storyboards/M060.png",
+      "benefit": "Develops coordinated lower-body extension, shoulder mobility, wrist mobility and shooting mechanics.",
+      "steps": [
+        "Begin in a balanced shooting stance with feet shoulder-width apart.",
+        "Slightly bend the knees and hips.",
+        "Raise the shooting hand into the shooting pocket, with the opposite hand acting as the guide hand.",
+        "Smoothly extend the knees, hips and shooting arm.",
+        "Finish with a relaxed wrist and fingers pointing towards the imaginary basket.",
+        "Briefly hold the follow-through before returning to the starting position.",
+        "Keep both feet grounded throughout."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M061",
+      "name": "Shoulder blade squeezes",
+      "instruction": "Stand tall and gently draw shoulder blades together, then release.",
+      "cue": "Avoid shrugging or arching.",
+      "gif": "production/M061.gif",
+      "storyboard": "storyboards/M061.png",
+      "benefit": "Develops shoulder blade control and postural stability, supporting shooting mechanics, passing and upper-body movement.",
+      "steps": [
+        "Keep shoulders down and relaxed.",
+        "Draw the shoulder blades together without shrugging.",
+        "Keep elbows close to the body.",
+        "Avoid arching the lower back.",
+        "Hold each squeeze for two seconds."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete stands upright with her elbows bent at 90 degrees and held close to her sides. She gently draws her shoulder blades together, holds briefly and releases back to the starting position."
+    },
+    {
+      "id": "M062",
+      "name": "Shoulder circles",
+      "instruction": "Circle shoulders slowly forwards and backwards.",
+      "cue": "Keep arms relaxed.",
+      "gif": "production/M062.gif",
+      "storyboard": "storyboards/M062.png",
+      "benefit": "Practises comfortable shoulder movement before shooting, passing and reaching overhead.",
+      "steps": [
+        "Stand tall with your arms resting by your sides.",
+        "Trace small, smooth circles with both shoulders, moving them forwards and backwards in turn.",
+        "Keep your neck and elbows relaxed."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M063",
+      "name": "Shoulder rolls",
+      "aliasOf": "M062"
+    },
+    {
+      "id": "M064",
+      "name": "Single-leg balance",
+      "instruction": "Stand on one leg with soft knee, near a wall.",
+      "cue": "Keep hips level; touch wall as needed.",
+      "gif": "production/M064.gif",
+      "storyboard": null,
+      "benefit": "Develops ankle stability, proprioception and postural control, supporting pivoting, changes of direction and controlled landings.",
+      "steps": [
+        "Keep the supporting knee slightly bent.",
+        "Maintain level hips and an upright torso.",
+        "Keep the supporting foot firmly grounded.",
+        "Focus on a stationary point ahead.",
+        "Maintain balance without excessive body movement.",
+        "Repeat on the opposite leg."
+      ],
+      "movement": "Balance",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M064.png",
+      "holdAfterMs": 1800
+    },
+    {
+      "id": "M065",
+      "name": "Single-leg hip hinges",
+      "instruction": "Hold wall, stand on one leg and hinge slightly as other leg reaches back.",
+      "cue": "Keep hips level; return slowly.",
+      "gif": "production/M065.gif",
+      "storyboard": "storyboards/M065.png",
+      "benefit": "Develops hamstring mobility, posterior-chain strength, hip stability and single-leg control, supporting acceleration, deceleration and controlled landings.",
+      "steps": [
+        "Stand beside a stable chair and rest one hand lightly on it. Soften the knee of your standing leg.",
+        "Hinge at the hip as your free leg reaches behind you. Keep your hips level and your back long.",
+        "Pause briefly with your leg extended, then return to standing with control.",
+        "As your balance improves, use less hand support. Progress to the same movement without the chair once you can stay steady."
+      ],
+      "movement": "Balance",
+      "pace": "Keep moving",
+      "pattern": "switch"
+    },
+    {
+      "id": "M066",
+      "name": "Single-leg mini squats",
+      "instruction": "Hold wall and bend standing knee slightly, then straighten.",
+      "cue": "Keep knee tracking over toes; shallow range only.",
+      "gif": "production/M066.gif",
+      "storyboard": "storyboards/M066.png",
+      "benefit": "Develops single-leg strength, knee stability and lower-body control, supporting deceleration, changes of direction and controlled landings.",
+      "steps": [
+        "Keep the supporting foot firmly planted.",
+        "Bend the supporting knee approximately 20–30 degrees.",
+        "Keep the knee aligned with the toes.",
+        "Maintain level hips and a neutral spine.",
+        "Avoid allowing the supporting knee to collapse inwards.",
+        "Use the chair for balance rather than bearing body weight.",
+        "Repeat on both legs."
+      ],
+      "movement": "Balance",
+      "pace": "Keep moving",
+      "pattern": "switch",
+      "setup": "The athlete stands on one leg, lightly holding a stable chair for balance. She slowly bends her supporting knee into a shallow squat, briefly holds and returns to standing without lowering her raised foot."
+    },
+    {
+      "id": "M067",
+      "name": "Split squats",
+      "instruction": "Stand in staggered stance and lower a short distance, then rise.",
+      "cue": "Hold support; keep front knee aligned.",
+      "gif": "production/M067.gif",
+      "storyboard": null,
+      "benefit": "Develops single-leg control, hip mobility and balance, supporting driving, acceleration and deceleration.",
+      "steps": [
+        "Keep both feet in the same position throughout.",
+        "Keep the front heel grounded and rear heel raised.",
+        "Maintain an upright torso.",
+        "Keep the front knee aligned with the toes.",
+        "Lower to a comfortable depth and repeat before switching legs."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "switch",
+      "setup": "The athlete begins in a staggered stance, holding a securely fixed support for balance. She slowly bends both knees, lowering her hips vertically before returning to the starting position."
+    },
+    {
+      "id": "M068",
+      "name": "Squat overhead reach",
+      "instruction": "Perform shallow squat, stand and reach overhead.",
+      "cue": "Keep heels down during squat.",
+      "gif": "production/M068.gif",
+      "storyboard": "storyboards/M068.png",
+      "benefit": "Develops coordinated ankle, hip, knee and shoulder mobility for rebounding and overhead reaching.",
+      "steps": [
+        "Stand with feet at a comfortable squat width and lower into a shallow squat.",
+        "Stand tall and reach both arms overhead in a comfortable range.",
+        "Lower the arms and repeat without arching your lower back."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete lowers into a comfortable bodyweight squat, then rises to standing while extending both arms overhead. She returns her arms to chest height before repeating."
+    },
+    {
+      "id": "M069",
+      "name": "Squat rocks",
+      "instruction": "Hold a stable support and gently lower into a comfortable shallow squat, shifting slightly.",
+      "cue": "Keep heels grounded; avoid deep forced positions.",
+      "gif": "production/M069.gif",
+      "storyboard": "storyboards/M069.png",
+      "benefit": "Develops ankle and hip mobility, supporting defensive positioning, rebounding and controlled landings.",
+      "steps": [
+        "Keep both heels grounded.",
+        "Keep knees aligned with toes.",
+        "Maintain a relaxed, neutral spine.",
+        "Use small, controlled rocking movements.",
+        "Only squat as deeply as comfortable."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete holds a stable support in front of her, lowers into a comfortable squat and gently rocks her weight forwards and backwards while maintaining the squat position."
+    },
+    {
+      "id": "M070",
+      "name": "Squats",
+      "instruction": "Sit hips back into a comfortable shallow squat and stand.",
+      "cue": "Keep knees tracking over toes.",
+      "gif": "production/M070.gif",
+      "storyboard": "storyboards/M070.png",
+      "benefit": "Develops ankle, knee and hip mobility and lower-body control, supporting defensive positioning, jumping and landing.",
+      "steps": [
+        "Keep both heels firmly grounded.",
+        "Keep knees aligned with toes.",
+        "Maintain a neutral spine and lifted chest.",
+        "Extend both arms forwards for balance.",
+        "Lower slowly over three seconds, then return to standing in a controlled manner."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete stands with her feet approximately shoulder-width apart, slowly lowers her hips backwards and downwards into a comfortable squat, then returns to standing."
+    },
+    {
+      "id": "M071",
+      "name": "Standing rotations",
+      "aliasOf": "M059"
+    },
+    {
+      "id": "M072",
+      "name": "Step-through knee lift",
+      "instruction": "Step forward slowly and lift opposite knee, then lower and alternate.",
+      "cue": "Use support and avoid rushing.",
+      "gif": "production/M072.gif",
+      "storyboard": null,
+      "benefit": "Develops hip mobility, single-leg stability and coordination, supporting layups, driving to the basket and acceleration.",
+      "steps": [
+        "Take a controlled step forward and transfer your weight onto your front foot.",
+        "Bring your opposite knee up to a comfortable height. Pause briefly at the top and stay tall.",
+        "Lower the foot with control, then step through and repeat on the other side."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M073",
+      "name": "Supported Cossack squats",
+      "instruction": "Hold stable support, stand wide and bend one knee slightly while other leg stays long; alternate.",
+      "cue": "Keep range shallow and comfortable.",
+      "gif": "production/M073.gif",
+      "storyboard": null,
+      "benefit": "Develops lateral hip mobility, inner-thigh flexibility and lower-body control, supporting defensive slides and changes of direction.",
+      "steps": [
+        "Keep the heel of the bent leg firmly grounded.",
+        "Keep the bent knee aligned with the toes.",
+        "Keep the opposite leg comfortably straight.",
+        "Shift the hips sideways and backwards.",
+        "Maintain a comfortable, shallow squat depth."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "alternate",
+      "setup": "The athlete begins in a wide stance, holding a stable support for balance. She shifts her hips towards one side, bending that knee while keeping the opposite leg straight. She then returns to centre and repeats on the other side."
+    },
+    {
+      "id": "M074",
+      "name": "Thread the needle",
+      "instruction": "On hands and knees slide one arm under the other, then return.",
+      "cue": "Keep movement gentle; avoid loading neck.",
+      "gif": "production/M074.gif",
+      "storyboard": "storyboards/M074.png",
+      "benefit": "Develops thoracic spine rotation and shoulder mobility, supporting passing, pivoting and upper-body recovery.",
+      "steps": [
+        "Start on hands and knees with a steady base.",
+        "Slide one arm under your other arm, allowing your chest to turn gently.",
+        "Pause briefly with the arm threaded, then return slowly to hands and knees. Repeat on the other side."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M075",
+      "name": "Toe raises",
+      "instruction": "Stand with heels grounded and lift toes, then lower.",
+      "cue": "Hold wall for support.",
+      "gif": "production/M075.gif",
+      "storyboard": null,
+      "benefit": "Practises lifting the forefoot with the heel planted for better awareness of foot placement during stops.",
+      "steps": [
+        "Stand near a wall or stable support for balance.",
+        "Keep both heels grounded as you lift the front of each foot and toes.",
+        "Lower slowly and repeat without leaning backwards."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M076",
+      "name": "Triceps stretch",
+      "instruction": "Reach one arm overhead, bend elbow and gently support upper arm with other hand.",
+      "cue": "Avoid pulling hard or arching back.",
+      "gif": "production/M076.gif",
+      "storyboard": "storyboards/M076.png",
+      "benefit": "Develops triceps and overhead shoulder flexibility, supporting shooting, rebounding and overhead passing.",
+      "steps": [
+        "Keep the head upright and shoulders relaxed.",
+        "Keep the raised elbow pointing upwards.",
+        "Avoid arching the lower back.",
+        "Apply gentle pressure without forcing the stretch.",
+        "Repeat on the opposite side."
+      ],
+      "movement": "Static stretch",
+      "pace": "Stop and hold",
+      "pattern": "switch",
+      "holdPose": "holds/M076.png",
+      "holdAfterMs": 1700,
+      "setup": "The athlete stands upright, raises one arm overhead and bends her elbow so her hand reaches towards her upper back. Using her opposite hand, she gently guides the raised elbow towards the centre of her head, holds the stretch and then releases."
+    },
+    {
+      "id": "M077",
+      "name": "Walk",
+      "instruction": "Walk easily around the room or march gently in place.",
+      "cue": "Keep pace relaxed.",
+      "gif": "production/M077.gif",
+      "storyboard": "storyboards/M077.png",
+      "benefit": "Keeps the ankles and hips moving at an easy pace after games or on rest days.",
+      "steps": [
+        "Walk around the room at an easy pace, or march gently in place if space is limited.",
+        "Let your arms and shoulders relax and keep breathing comfortably."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M078",
+      "name": "Wall slides",
+      "instruction": "Stand facing wall with forearms against it and slide arms up and down comfortably.",
+      "cue": "Avoid shrugging or arching back.",
+      "gif": "production/M078.gif",
+      "storyboard": "storyboards/M078.png",
+      "benefit": "Develops overhead shoulder mobility, upper-back mobility and shoulder blade control, supporting shooting, rebounding and overhead passing.",
+      "steps": [
+        "Stand facing a wall with your forearms resting on it.",
+        "Slide both arms up within a comfortable range, then lower them with control. Avoid shrugging or arching your lower back.",
+        "If limited mobility or soreness makes the standing version uncomfortable, try the same arm movement lying on your back with your knees bent. Keep the range comfortable."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M079",
+      "name": "Wide hip hinges",
+      "instruction": "Stand wide with soft knees and hinge hips back, then stand.",
+      "cue": "Keep back long and feet grounded.",
+      "gif": "production/M079.gif",
+      "storyboard": "storyboards/M079.png",
+      "benefit": "Practises a hip hinge with a wider base for defensive and rebounding positions.",
+      "steps": [
+        "Stand wider than shoulder width with your knees soft and feet flat.",
+        "Push the hips back and tip forward slightly, keeping your back long.",
+        "Return to standing through both feet and repeat."
+      ],
+      "movement": "Movement control",
+      "pace": "Keep moving",
+      "pattern": "continuous"
+    },
+    {
+      "id": "M080",
+      "name": "World’s greatest stretch",
+      "instruction": "Step into a supported shallow lunge, place hand on a stable chair or floor if comfortable, rotate chest gently toward front leg and return.",
+      "cue": "Use support; avoid forcing depth or rotation.",
+      "gif": "production/M080-top-hold.gif",
+      "storyboard": null,
+      "benefit": "Combines hip flexor mobility, thoracic spine rotation, groin mobility and shoulder mobility in one functional exercise.",
+      "steps": [
+        "Step into a shallow lunge and support one hand on the floor or a stable chair.",
+        "Rotate your chest gently towards the front leg and lift the other arm only as far as you can comfortably control.",
+        "Pause for 1–2 seconds at the top of the rotation, then lower your arm and return with control. Repeat on the other side."
+      ],
+      "movement": "Movement control",
+      "pace": "Move, then pause at the top",
+      "pattern": "alternate"
+    },
+    {
+      "id": "M081",
+      "name": "Wrist circles",
+      "instruction": "Hold hands in front and gently circle wrists both directions.",
+      "cue": "Keep fingers relaxed.",
+      "gif": "production/M081.gif",
+      "storyboard": "storyboards/M081.png",
+      "benefit": "Develops wrist mobility for shooting, ball handling, passing and receiving the ball.",
+      "steps": [
+        "Keep fingers and hands relaxed.",
+        "Keep elbows close to the body.",
+        "Isolate movement at the wrists.",
+        "Perform controlled circles in both directions.",
+        "Maintain a comfortable, pain-free range."
+      ],
+      "movement": "Dynamic mobility",
+      "pace": "Keep moving",
+      "pattern": "continuous",
+      "setup": "The athlete stands upright with her elbows bent at 90 degrees and forearms extended forwards. Keeping her forearms stationary, she slowly rotates both hands in continuous circles from the wrist joints."
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1,
+      "name": "Full-body reset",
+      "seconds": 420,
+      "ids": [
+        "M050",
+        "M005",
+        "M036",
+        "M018",
+        "M057",
+        "M062"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Establishes mobility through the major joints used during basketball.",
+      "focus": "General mobility"
+    },
+    {
+      "id": 2,
+      "name": "Happy hips",
+      "seconds": 420,
+      "ids": [
+        "M036",
+        "M002",
+        "M038",
+        "M013",
+        "M004",
+        "M031"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports defensive slides, pivoting and changes of direction.",
+      "focus": "Hip rotation and flexibility"
+    },
+    {
+      "id": 3,
+      "name": "Ankle essentials",
+      "seconds": 360,
+      "ids": [
+        "M005",
+        "M042",
+        "M017",
+        "M010",
+        "M016"
+      ],
+      "activeSeconds": 300,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports comfortable squatting, jumping and landing mechanics.",
+      "focus": "Ankle mobility and foot control"
+    },
+    {
+      "id": 4,
+      "name": "Upper-body release",
+      "seconds": 360,
+      "ids": [
+        "M006",
+        "M078",
+        "M052",
+        "M028",
+        "M019"
+      ],
+      "activeSeconds": 300,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports overhead reaching, shooting and passing.",
+      "focus": "Shoulders and upper back"
+    },
+    {
+      "id": 5,
+      "name": "Gentle recovery",
+      "seconds": 480,
+      "ids": [
+        "M077",
+        "M055",
+        "M032",
+        "M029",
+        "M017",
+        "M018",
+        "M012"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Maintains comfortable movement following a busy basketball day.",
+      "focus": "Recovery after games or training"
+    },
+    {
+      "id": 6,
+      "name": "Strong foundations",
+      "seconds": 420,
+      "ids": [
+        "M034",
+        "M042",
+        "M016",
+        "M075",
+        "M064",
+        "M069"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Develops foot and ankle control for stopping and changing direction.",
+      "focus": "Ankles and lower body"
+    },
+    {
+      "id": 7,
+      "name": "Hamstring mobility",
+      "seconds": 420,
+      "ids": [
+        "M050",
+        "M033",
+        "M048",
+        "M003",
+        "M039",
+        "M031"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports running stride, hip hinging and controlled deceleration.",
+      "focus": "Ankles and lower body"
+    },
+    {
+      "id": 8,
+      "name": "Quadriceps and hip flexors",
+      "seconds": 360,
+      "ids": [
+        "M041",
+        "M055",
+        "M038",
+        "M057",
+        "M031"
+      ],
+      "activeSeconds": 300,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports running, jumping and driving towards the basket.",
+      "focus": "Ankles and lower body"
+    },
+    {
+      "id": 9,
+      "name": "Squat mobility",
+      "seconds": 480,
+      "ids": [
+        "M042",
+        "M036",
+        "M004",
+        "M069",
+        "M045",
+        "M070",
+        "M010"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports a comfortable low defensive stance and rebounding position.",
+      "focus": "Ankles and lower body"
+    },
+    {
+      "id": 10,
+      "name": "Lower-body recovery",
+      "seconds": 480,
+      "ids": [
+        "M077",
+        "M017",
+        "M010",
+        "M032",
+        "M055",
+        "M029",
+        "M013"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Provides gentle movement after games and lower-body training.",
+      "focus": "Ankles and lower body"
+    },
+    {
+      "id": 11,
+      "name": "Defensive mobility",
+      "seconds": 420,
+      "ids": [
+        "M036",
+        "M044",
+        "M004",
+        "M045",
+        "M069",
+        "M027"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports defensive slides and maintaining a low stance.",
+      "focus": "Hips and multidirectional movement"
+    },
+    {
+      "id": 12,
+      "name": "Hip rotation",
+      "seconds": 420,
+      "ids": [
+        "M040",
+        "M037",
+        "M002",
+        "M001",
+        "M029",
+        "M056"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports pivoting, turning and transitioning between movement directions.",
+      "focus": "Hips and multidirectional movement"
+    },
+    {
+      "id": 13,
+      "name": "Lunge and reach",
+      "seconds": 480,
+      "ids": [
+        "M041",
+        "M058",
+        "M057",
+        "M049",
+        "M045",
+        "M038",
+        "M039"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Develops coordinated hip, ankle and trunk movement for attacking the basket.",
+      "focus": "Hips and multidirectional movement"
+    },
+    {
+      "id": 14,
+      "name": "Groin mobility",
+      "seconds": 360,
+      "ids": [
+        "M047",
+        "M004",
+        "M013",
+        "M073",
+        "M079"
+      ],
+      "activeSeconds": 300,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports wide defensive positions and lateral changes of direction.",
+      "focus": "Hips and multidirectional movement"
+    },
+    {
+      "id": 15,
+      "name": "Hip mobility flow",
+      "seconds": 540,
+      "ids": [
+        "M040",
+        "M002",
+        "M004",
+        "M080",
+        "M045",
+        "M031",
+        "M029"
+      ],
+      "activeSeconds": 480,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        120,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Combines hip rotation, extension and lateral mobility.",
+      "focus": "Hips and multidirectional movement"
+    },
+    {
+      "id": 16,
+      "name": "Shooting mobility",
+      "seconds": 360,
+      "ids": [
+        "M062",
+        "M078",
+        "M081",
+        "M053",
+        "M060"
+      ],
+      "activeSeconds": 300,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports comfortable shoulder elevation and shooting range of motion.",
+      "focus": "Upper body and spinal mobility"
+    },
+    {
+      "id": 17,
+      "name": "Rotate and reach",
+      "seconds": 420,
+      "ids": [
+        "M018",
+        "M052",
+        "M074",
+        "M043",
+        "M059",
+        "M020"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports passing across the body and rotating while pivoting.",
+      "focus": "Upper body and spinal mobility"
+    },
+    {
+      "id": 18,
+      "name": "Shoulder freedom",
+      "seconds": 420,
+      "ids": [
+        "M007",
+        "M061",
+        "M078",
+        "M028",
+        "M024",
+        "M076"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports overhead passing, rebounding and shooting.",
+      "focus": "Upper body and spinal mobility"
+    },
+    {
+      "id": 19,
+      "name": "Posture reset",
+      "seconds": 360,
+      "ids": [
+        "M021",
+        "M051",
+        "M062",
+        "M018",
+        "M028",
+        "M078"
+      ],
+      "activeSeconds": 300,
+      "exerciseSeconds": [
+        30,
+        30,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Provides a movement break after prolonged sitting at school or travelling.",
+      "focus": "Upper body and spinal mobility"
+    },
+    {
+      "id": 20,
+      "name": "Upper-body recovery",
+      "seconds": 480,
+      "ids": [
+        "M006",
+        "M052",
+        "M074",
+        "M019",
+        "M024",
+        "M076",
+        "M012"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Maintains upper-body mobility following shooting and skills sessions.",
+      "focus": "Upper body and spinal mobility"
+    },
+    {
+      "id": 21,
+      "name": "Single-leg control",
+      "seconds": 420,
+      "ids": [
+        "M005",
+        "M042",
+        "M064",
+        "M030",
+        "M065",
+        "M041"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports layups, single-leg take-offs and controlled landings.",
+      "focus": "Balance and joint stability"
+    },
+    {
+      "id": 22,
+      "name": "Knee and hip control",
+      "seconds": 480,
+      "ids": [
+        "M036",
+        "M031",
+        "M022",
+        "M070",
+        "M067",
+        "M046",
+        "M038"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Develops coordinated control of the hips, knees and ankles.",
+      "focus": "Balance and joint stability"
+    },
+    {
+      "id": 23,
+      "name": "Ankle stability",
+      "seconds": 420,
+      "ids": [
+        "M005",
+        "M035",
+        "M016",
+        "M075",
+        "M009",
+        "M023"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Develops foot and ankle awareness during multidirectional movement.",
+      "focus": "Balance and joint stability"
+    },
+    {
+      "id": 24,
+      "name": "Core and mobility",
+      "seconds": 480,
+      "ids": [
+        "M018",
+        "M011",
+        "M025",
+        "M031",
+        "M056",
+        "M052",
+        "M019"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Develops trunk control while the arms and legs move independently.",
+      "focus": "Balance and joint stability"
+    },
+    {
+      "id": 25,
+      "name": "Landing foundations",
+      "seconds": 420,
+      "ids": [
+        "M042",
+        "M070",
+        "M039",
+        "M015",
+        "M066",
+        "M023"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Practises the joint positions and control required for landing and deceleration, without additional jumping.",
+      "focus": "Balance and joint stability"
+    },
+    {
+      "id": 26,
+      "name": "Defensive specialist",
+      "seconds": 480,
+      "ids": [
+        "M042",
+        "M044",
+        "M004",
+        "M045",
+        "M069",
+        "M027",
+        "M026"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports lateral defensive movement and comfortable defensive positioning.",
+      "focus": "Basketball-specific mobility"
+    },
+    {
+      "id": 27,
+      "name": "Drive to the basket",
+      "seconds": 480,
+      "ids": [
+        "M041",
+        "M048",
+        "M057",
+        "M038",
+        "M039",
+        "M072",
+        "M008"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports stride length, layup positioning and single-leg control.",
+      "focus": "Basketball-specific mobility"
+    },
+    {
+      "id": 28,
+      "name": "Pivot and pass",
+      "seconds": 420,
+      "ids": [
+        "M040",
+        "M002",
+        "M052",
+        "M049",
+        "M054",
+        "M059"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Supports controlled pivoting, passing and rotational coordination.",
+      "focus": "Basketball-specific mobility"
+    },
+    {
+      "id": 29,
+      "name": "Rebound and reach",
+      "seconds": 420,
+      "ids": [
+        "M042",
+        "M078",
+        "M069",
+        "M068",
+        "M014",
+        "M008"
+      ],
+      "activeSeconds": 360,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Develops coordinated ankle, hip and shoulder movement for rebounding.",
+      "focus": "Basketball-specific mobility"
+    },
+    {
+      "id": 30,
+      "name": "Basketball movement flow",
+      "seconds": 540,
+      "ids": [
+        "M042",
+        "M040",
+        "M080",
+        "M045",
+        "M068",
+        "M065",
+        "M059"
+      ],
+      "activeSeconds": 480,
+      "exerciseSeconds": [
+        60,
+        60,
+        120,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Combines the major movement patterns used during a game.",
+      "focus": "Basketball-specific mobility"
+    },
+    {
+      "id": 31,
+      "name": "Five-minute express",
+      "seconds": 300,
+      "ids": [
+        "M050",
+        "M042",
+        "M040",
+        "M045",
+        "M059",
+        "M068"
+      ],
+      "activeSeconds": 240,
+      "exerciseSeconds": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "transitionSeconds": 60,
+      "description": "A quick whole-body movement break on busy days.",
+      "focus": "Whole-body mobility and recovery"
+    },
+    {
+      "id": 32,
+      "name": "Morning mobility",
+      "seconds": 480,
+      "ids": [
+        "M050",
+        "M062",
+        "M018",
+        "M036",
+        "M002",
+        "M033",
+        "M057"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Provides gentle movement after sleeping or prolonged inactivity.",
+      "focus": "Whole-body mobility and recovery"
+    },
+    {
+      "id": 33,
+      "name": "Evening wind-down",
+      "seconds": 540,
+      "ids": [
+        "M077",
+        "M032",
+        "M029",
+        "M038",
+        "M013",
+        "M052",
+        "M019",
+        "M012"
+      ],
+      "activeSeconds": 480,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "A low-intensity session suitable for evenings after training.",
+      "focus": "Whole-body mobility and recovery"
+    },
+    {
+      "id": 34,
+      "name": "Tournament recovery",
+      "seconds": 480,
+      "ids": [
+        "M077",
+        "M005",
+        "M017",
+        "M055",
+        "M032",
+        "M029",
+        "M052"
+      ],
+      "activeSeconds": 420,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "Maintains gentle movement during periods of multiple games.",
+      "focus": "Whole-body mobility and recovery"
+    },
+    {
+      "id": 35,
+      "name": "Complete basketball mobility",
+      "seconds": 600,
+      "ids": [
+        "M042",
+        "M040",
+        "M002",
+        "M080",
+        "M045",
+        "M065",
+        "M052",
+        "M078"
+      ],
+      "activeSeconds": 540,
+      "exerciseSeconds": [
+        60,
+        60,
+        60,
+        120,
+        60,
+        60,
+        60,
+        60
+      ],
+      "transitionSeconds": 60,
+      "description": "A comprehensive routine covering the major mobility requirements of basketball.",
+      "focus": "Whole-body mobility and recovery"
+    }
+  ]
+}
