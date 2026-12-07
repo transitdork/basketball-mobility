@@ -128,7 +128,7 @@ function initialise({exercises, sessions}) {
   function sessionList() {
     const done = progress();
     const {count,next,label}=homeProgress(done);
-    return `<section class="hero"><div class="copy"><div class="tag">BETA</div><h1>Basketball mobility</h1><p>Follow 35 short basketball mobility sessions, with a demonstration for every exercise.</p><a class="primary" id="home-start" href="#session/${next.id}">${label}</a></div><img src="./hero-full-body.jpg" width="1000" height="1000" alt="Athlete demonstrating a lateral lunge"></section>
+    return `<section class="hero"><div class="copy"><div class="hero-intro"><div class="tag">BETA</div><h1>Basketball mobility</h1><p>Follow 35 short basketball mobility sessions, with a demonstration for every exercise.</p></div><a class="primary" id="home-start" href="#session/${next.id}">${label}</a></div><img src="./hero-full-body.jpg" width="1000" height="1000" alt="Athlete demonstrating a lateral lunge"></section>
       ${safetyDisclosure}
       <div class="sectionHead"><h2>Sessions</h2><span class="meta">${count} / ${sessions.length} completed</span></div>
       <label>Find a session <input class="search" id="session-search" type="search" placeholder="Search by name or number"></label>

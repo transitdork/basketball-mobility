@@ -58,5 +58,11 @@ body:has(#storyboard-viewer[open]){overflow:hidden}
 .refresh-status:not(:empty) { position: fixed; z-index: 5; inset: auto 12px max(12px, env(safe-area-inset-bottom)); width: fit-content; max-width: calc(100% - 24px); margin-inline: auto; padding: 8px 14px; border-radius: 10px; background: var(--navy); color: white; pointer-events: none; }
 
 @media (max-width:690px) {
-  .hero img { width: 40%; justify-self: center; border-radius: 10px; margin-bottom: 16px; }
+  .hero { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 24px; }
+  .hero .copy { display: contents; }
+  .hero-intro { grid-column: 1 / -1; }
+  .hero-intro p { margin-bottom: 0; }
+  .hero #home-start, .hero img { width: 100%; border-radius: 10px; }
+  .hero #home-start { align-self: stretch; padding: 12px; text-align: center; }
+  .hero img { align-self: stretch; }
 }
