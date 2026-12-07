@@ -50,3 +50,6 @@ body:has(#storyboard-viewer[open]){overflow:hidden}
 
 /* Route changes move focus to the content landmark for assistive technology. */
 #app:focus { outline: none; }
+
+.installed-app { overscroll-behavior-y: contain; }
+.refresh-status:not(:empty) { position: fixed; z-index: 5; inset: auto 12px max(12px, env(safe-area-inset-bottom)); width: fit-content; max-width: calc(100% - 24px); margin-inline: auto; padding: 8px 14px; border-radius: 10px; background: var(--navy); color: white; pointer-events: none; }

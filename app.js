@@ -543,10 +543,117 @@ function initialise({exercises, sessions}) {
   });
   window.addEventListener('hashchange',()=>{if(viewer.open){pausedForViewer=null;viewer.close();}render();window.scrollTo(0,0);app.focus({preventScroll:true});});
   window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;if(location.hash==='#settings')render();});
-  navigator.serviceWorker?.register('./sw.js').catch(console.error);
+  setupUpdates(() => state && !state.done && location.hash === '#session/' + state.id, () => viewer.open);
   render();
   openDB().then(db=>{database=db;return readDB();}).then(entries=>{
     for(const item of entries) overrides.set(item.key,item);
     if(entries.length) render();
   }).catch(console.error);
+}
+
+
+function setupUpdates(hasUnfinishedSession, storyboardOpen) {
+  const worker = navigator.serviceWorker;
+  const status = document.querySelector('#refresh-status');
+  let controlled = Boolean(worker?.controller);
+  let updateReady = false;
+  let checkInFlight;
+  let noticeTimeout;
+  let pullStart;
+  let reloading = false;
+
+  function showNotice(message, dismiss = false) {
+    clearTimeout(noticeTimeout);
+    status.textContent = message;
+    if (dismiss) noticeTimeout = setTimeout(() => { status.textContent = ''; }, 3000);
+  }
+
+  function reloadWhenSafe(requested = false) {
+    if (reloading || (!requested && !updateReady) || document.hidden ||
+        hasUnfinishedSession() || storyboardOpen()) return;
+    reloading = true;
+    location.reload();
+  }
+
+  worker?.addEventListener('controllerchange', () => {
+    // First installation already controls the version loaded on this page.
+    if (controlled) updateReady = true;
+    controlled = Boolean(worker.controller);
+    reloadWhenSafe();
+  });
+
+  const registration = worker?.register('./sw.js', {updateViaCache: 'none'});
+  registration?.catch(console.debug);
+  async function checkForUpdate() {
+    if (!registration || !navigator.onLine) return;
+    if (!checkInFlight) {
+      checkInFlight = registration.then(reg => reg.update())
+        .finally(() => { checkInFlight = null; });
+    }
+    return checkInFlight;
+  }
+
+  function checkAutomatically() {
+    if (document.hidden) return;
+    reloadWhenSafe();
+    checkForUpdate().catch(console.debug);
+  }
+
+  checkAutomatically();
+  window.addEventListener('pageshow', checkAutomatically);
+  window.addEventListener('online', checkAutomatically);
+  window.addEventListener('hashchange', () => reloadWhenSafe());
+  document.addEventListener('visibilitychange', checkAutomatically);
+  document.querySelector('#storyboard-viewer').addEventListener('close', () => reloadWhenSafe());
+  setInterval(checkAutomatically, 15 * 60 * 1000);
+
+  async function refresh() {
+    if (hasUnfinishedSession()) {
+      showNotice('Finish or close your session before refreshing.', true);
+      return;
+    }
+    if (!navigator.onLine) {
+      showNotice('You’re offline. Refresh when you’re back online.', true);
+      return;
+    }
+    showNotice('Checking for updates…');
+    try {
+      const reg = await checkForUpdate();
+      // The new worker activates itself. Reload once it controls the page.
+      if (reg?.installing || reg?.waiting) {
+        showNotice('Downloading update…', true);
+      } else {
+        reloadWhenSafe(true);
+        if (!reloading) showNotice('Refresh after your session.', true);
+      }
+    } catch {
+      showNotice('Couldn’t check for updates. Try again shortly.', true);
+    }
+  }
+
+  // Use the custom gesture in the installed app. Mobile browsers can keep
+  // their own refresh gesture where supported.
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (!standalone) return;
+
+  document.documentElement.classList.add('installed-app');
+  window.addEventListener('touchstart', event => {
+    const target = event.target;
+    pullStart = null;
+    if (event.touches.length !== 1 || window.scrollY > 0 || storyboardOpen() ||
+        target.closest('button, a, input, select, textarea, summary, [contenteditable]')) return;
+    const touch = event.touches[0];
+    pullStart = {id: touch.identifier, x: touch.clientX, y: touch.clientY};
+  }, {passive: true});
+
+  window.addEventListener('touchend', event => {
+    const start = pullStart;
+    pullStart = null;
+    if (!start || window.scrollY > 0 || storyboardOpen()) return;
+    const touch = Array.from(event.changedTouches).find(t => t.identifier === start.id);
+    if (touch && touch.clientY - start.y >= 75 &&
+        touch.clientY - start.y > 1.5 * Math.abs(touch.clientX - start.x)) void refresh();
+  }, {passive: true});
+
+  window.addEventListener('touchcancel', () => { pullStart = null; }, {passive: true});
 }
