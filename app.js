@@ -100,7 +100,7 @@ function initialise({exercises, sessions}) {
     window.speechSynthesis.speak(announcement);
     return true;
   };
-  const safetyText=`<p>Move slowly and stay within a comfortable range. A gentle pulling sensation is fine. Stop if you feel pain or an injury feels worse. Breathe normally and avoid bouncing. If pain continues or you’re returning from an injury, seek advice from a health professional before continuing.</p><a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848" target="_blank" rel="noopener noreferrer">Stretching safety guide</a>`;
+  const safetyText=`<p>Move slowly and stay within a comfortable range. A gentle pulling sensation is fine. Stop if you feel pain or an injury feels worse. Breathe normally and avoid bouncing. If pain continues or you’re returning from an injury, seek advice from a health professional before continuing.</p><a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848" target="_blank" rel="noopener noreferrer">Mayo Clinic Stretching Safety</a>`;
   const safety=`<aside class="safety-note" aria-label="Stretching safety"><strong>Stretching safety</strong>${safetyText}</aside>`;
   const safetyDisclosure=`<details class="safety-note"><summary>Stretching safety</summary>${safetyText}</details>`;
   function completion(value) {
@@ -130,7 +130,7 @@ function initialise({exercises, sessions}) {
     const done = progress();
     const {count,next,label}=homeProgress(done);
     return `<section class="hero"><div class="copy"><div class="tag">BETA</div><h1>Basketball mobility</h1><p>Follow 35 short basketball mobility sessions, with a demonstration for every exercise.</p><a class="primary" id="home-start" href="#session/${next.id}">${label}</a></div><img src="./hero-full-body.jpg" width="1000" height="1000" alt="Athlete demonstrating a lateral lunge"></section>
-      ${safety}
+      ${safetyDisclosure}
       <div class="sectionHead"><h2>Sessions</h2><span class="meta">${count} / ${sessions.length} completed</span></div>
       <label>Find a session <input class="search" id="session-search" type="search" placeholder="Search by name or number"></label>
       <div class="grid" id="session-results">${sessionCards()}</div>`;
@@ -541,7 +541,19 @@ function initialise({exercises, sessions}) {
   document.addEventListener('visibilitychange',()=>{
     if(document.visibilityState==='hidden') yieldAudio();
   });
-  window.addEventListener('hashchange',()=>{if(viewer.open){pausedForViewer=null;viewer.close();}render();window.scrollTo(0,0);app.focus({preventScroll:true});});
+  window.addEventListener('hashchange', () => {
+    if (viewer.open) {
+      pausedForViewer = null;
+      viewer.close();
+    }
+    render();
+    window.scrollTo(0, 0);
+    const heading = app.querySelector('h1, h2');
+    if (heading) {
+      heading.tabIndex = -1;
+      heading.focus({preventScroll: true});
+    }
+  });
   window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;if(location.hash==='#settings')render();});
   setupUpdates(() => state && !state.done && location.hash === '#session/' + state.id, () => viewer.open);
   render();

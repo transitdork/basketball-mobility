@@ -1,7 +1,7 @@
-const SHELL = 'boomers-mobility-shell-v22';
+const SHELL = 'boomers-mobility-shell-v23';
 const MEDIA = 'boomers-mobility-media-v4';
 const root = new URL(self.registration.scope);
-const shell = ['./','./index.html','./styles.css?v=22','./app.js?v=22','./timing.mjs','./library.json','./hero-full-body.jpg','./mobility-icon-80.png','./mobility-icon-180.png','./mobility-icon-192.png','./mobility-icon-512.png','./manifest.webmanifest'];
+const shell = ['./','./index.html','./styles.css?v=23','./app.js?v=23','./timing.mjs','./library.json','./hero-full-body.jpg','./mobility-icon-80.png','./mobility-icon-180.png','./mobility-icon-192.png','./mobility-icon-512.png','./manifest.webmanifest'];
 const relative = url => url.origin === root.origin && url.pathname.startsWith(root.pathname) ? url.pathname.slice(root.pathname.length) : '';
 const allowedMedia = path => /^(production\/M\d{3}(?:-side-hold|-top-hold|-panel3|-frames-9-to-3|-planted-pivot|-five-frames)?\.gif|holds\/M\d{3}(?:-side-hold|-other-side|-panel3|-frame-6)?\.png|storyboards\/M\d{3}\.(png|jpg|webp))$/.test(path);
 self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(shell.map(path=>new Request(new URL(path,root),{cache:'reload'})))).then(()=>self.skipWaiting())));

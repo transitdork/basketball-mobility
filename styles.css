@@ -43,13 +43,18 @@ body:has(#storyboard-viewer[open]){overflow:hidden}
 }
 .timer-bar .clock.final-count{font-weight:950;color:#754500}
 .safety-note{background:#fff8da;border-left:4px solid var(--yellow);border-radius:8px;margin:0 0 20px;padding:12px 15px}
+.safety-note summary{cursor:pointer;font-weight:750}
 .safety-note p{margin:3px 0 4px}
 .safety-note a{font-size:.87rem;text-underline-offset:2px}
 .brand-icon{display:block;flex:none;width:36px;height:36px;border-radius:8px}
 @media(max-width:690px){.brand{gap:6px}.brand-icon{width:27px;height:27px}}
 
-/* Route changes move focus to the content landmark for assistive technology. */
-#app:focus { outline: none; }
+/* Route changes move focus to the page heading for assistive technology. */
+#app :is(h1, h2)[tabindex="-1"]:focus { outline: none; }
 
 .installed-app { overscroll-behavior-y: contain; }
 .refresh-status:not(:empty) { position: fixed; z-index: 5; inset: auto 12px max(12px, env(safe-area-inset-bottom)); width: fit-content; max-width: calc(100% - 24px); margin-inline: auto; padding: 8px 14px; border-radius: 10px; background: var(--navy); color: white; pointer-events: none; }
+
+@media (max-width:690px) {
+  .hero img { width: 40%; justify-self: center; border-radius: 10px; margin-bottom: 16px; }
+}
