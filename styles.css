@@ -36,6 +36,11 @@ body:has(#storyboard-viewer[open]){overflow:hidden}
 .ready-countdown h1{margin:0;font-size:clamp(1.8rem,5vw,2.75rem);letter-spacing:-.025em}
 .ready-countdown .clock{font-size:clamp(5rem,18vw,9rem);color:var(--yellow);margin:10px 0}
 .ready-countdown p{margin:0;color:#dbe3f0}
+@media (max-width:690px) {
+  .timer-bar { padding-inline: 12px; }
+  .timer-bar .timer-actions { flex-basis: 100%; gap: 4px; }
+  .timer-actions button { flex: 1 0 auto; padding: 4px; font-size: .8125rem; white-space: nowrap; }
+}
 .timer-bar .clock.final-count{font-weight:950;color:#754500}
 .safety-note{background:#fff8da;border-left:4px solid var(--yellow);border-radius:8px;margin:0 0 20px;padding:12px 15px}
 .safety-note p{margin:3px 0 4px}
